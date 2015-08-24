@@ -1,3 +1,5 @@
+# lushan 设计理念
+
 作者：[taohui](http://weibo.com/taohui3)
 
 *这篇文章来自于我发给同事的邮件：*
