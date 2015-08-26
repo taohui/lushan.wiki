@@ -1,3 +1,4 @@
+
 # lushan 设计理念
 
 作者：[taohui](http://weibo.com/taohui3)
